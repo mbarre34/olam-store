@@ -1,0 +1,11 @@
+Pon aqui las fotos de tus productos, con el numero del producto como nombre:
+
+  1.jpg  -> Proyector portatil HD
+  2.jpg  -> Camara de seguridad WiFi
+  3.jpg  -> Perfume Aura 100 ml
+  4.jpg  -> Perfume Noir 100 ml
+  5.jpg  -> Audifonos inalambricos
+  6.jpg  -> Soporte para celular de carro
+
+Tambien sirven .png, .jpeg o .webp. Si falta una foto, la tienda muestra una ilustracion.
+Despues recarga la pagina con Ctrl+F5.

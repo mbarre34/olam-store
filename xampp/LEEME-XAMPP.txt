@@ -1,0 +1,18 @@
+OLAM STORE en XAMPP  (React + PHP + MySQL)
+===========================================
+1. Copia la carpeta "olam-store" dentro de  C:\xampp\htdocs\   (queda C:\xampp\htdocs\olam-store)
+2. Abre el Panel de XAMPP y enciende  Apache  y  MySQL  (botón Start de cada uno).
+3. Abre en el navegador:   http://localhost/olam-store/
+   La primera vez, la API crea sola la base de datos "olam_store", las tablas y 6 productos de ejemplo.
+4. Documentación de la API:  http://localhost/olam-store/api-docs.html
+5. Ver los datos en phpMyAdmin:  http://localhost/phpmyadmin  -> base olam_store (tablas productos y pedidos)
+
+Si MySQL tiene clave en tu XAMPP, cámbiala en  api\config.php  (por defecto: usuario root, sin clave).
+Si el puerto 80 está ocupado, cambia el puerto de Apache en XAMPP y abre http://localhost:PUERTO/olam-store/
+
+Estructura:
+  index.html, assets/   -> front-end en React (ya compilado)
+  api/index.php         -> API REST en PHP (productos y pedidos)
+  api/config.php        -> datos de conexión a MySQL
+  api/.htaccess         -> redirige las rutas /api/... a index.php
+  api-docs.html         -> documentación de la API

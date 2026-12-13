@@ -1,0 +1,15 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olam Store – Documentación de la API</title>
+<style>body{font-family:system-ui,Segoe UI,Arial;max-width:820px;margin:32px auto;padding:0 16px;color:#1d2b27}h1{color:#1f6f5c}
+.e{border:1px solid #d9e6e1;border-radius:10px;padding:12px 16px;margin:10px 0}.m{display:inline-block;min-width:64px;font-weight:700;color:#fff;border-radius:6px;padding:2px 8px;margin-right:8px;text-align:center}
+.GET{background:#2b8a6e}.POST{background:#e08a1e}.PUT{background:#3b73b9}.DELETE{background:#c0504d}code{background:#f0f5f3;padding:1px 6px;border-radius:4px}a{color:#1f6f5c}</style></head><body>
+<h1>Olam Store – API REST (PHP + MySQL)</h1>
+<p>Base: <code>/olam-store/api</code>. Todas las respuestas son JSON. <a href="./">Volver a la tienda</a></p>
+<div class="e"><span class="m GET">GET</span><code>/productos</code> – Lista los productos (opcional <code>?categoria=Perfumes</code>). <a href="api/productos" target="_blank">Probar</a></div>
+<div class="e"><span class="m GET">GET</span><code>/productos/{id}</code> – Consulta un producto. <a href="api/productos/1" target="_blank">Probar</a></div>
+<div class="e"><span class="m POST">POST</span><code>/productos</code> – Crea un producto. Cuerpo: <code>{"nombre","categoria","descripcion","precio","stock"}</code></div>
+<div class="e"><span class="m PUT">PUT</span><code>/productos/{id}</code> – Actualiza un producto.</div>
+<div class="e"><span class="m DELETE">DELETE</span><code>/productos/{id}</code> – Elimina un producto.</div>
+<div class="e"><span class="m POST">POST</span><code>/pedidos</code> – Registra un pedido: valida stock, calcula el total y descuenta inventario. Cuerpo: <code>{"cliente","telefono","direccion","productoId","cantidad"}</code>. Errores: 400 (datos o stock insuficiente), 404 (producto inexistente).</div>
+<div class="e"><span class="m GET">GET</span><code>/pedidos</code> – Lista los pedidos registrados. <a href="api/pedidos" target="_blank">Probar</a></div>
+</body></html>

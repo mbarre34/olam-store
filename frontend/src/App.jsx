@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import Catalogo from './pages/Catalogo';
 import ProductoDetalle from './pages/ProductoDetalle';
 import Carrito from './pages/Carrito';
@@ -8,9 +9,9 @@ import NoEncontrada from './pages/NoEncontrada';
 
 export default function App() {
   return (
-    <>
+    <div className="app">
       <Navbar />
-      <main className="contenedor">
+      <main>
         <Routes>
           <Route path="/" element={<Catalogo />} />
           <Route path="/producto/:id" element={<ProductoDetalle />} />
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="*" element={<NoEncontrada />} />
         </Routes>
       </main>
-    </>
+      <Footer />
+    </div>
   );
 }
